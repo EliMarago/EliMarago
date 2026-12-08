@@ -32,6 +32,6 @@ You can click the Preview link to take a look at your changes.
  🔗 https://elisabettaphotography.it
 
  **<p> 📋 My personal CV Portfolio </p>**
- https://elimarago.github.io/personal-portfolio/
+ https://personal-cvportfolio.netlify.app
 
 
